@@ -41,10 +41,14 @@ const VoxelDog = () => {
       const scW = container.clientWidth
       const scH = container.clientHeight
 
-      const renderer = new THREE.WebGLRenderer({
-        antialias: true,
-        alpha: true
-      })
+      let renderer
+      try {
+        renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
+      } catch {
+        // No WebGL: show the page without the 3D model instead of crashing
+        setLoading(false)
+        return
+      }
       renderer.setPixelRatio(window.devicePixelRatio)
       renderer.setSize(scW, scH)
       renderer.outputEncoding = THREE.sRGBEncoding
