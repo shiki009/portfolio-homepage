@@ -1,10 +1,10 @@
 import { Box, useColorModeValue } from '@chakra-ui/react';
 
 const Footer = () => {
-  const hintColor = useColorModeValue('#f0e7db', '#202023')
+  const hintColor = useColorModeValue('#fffafc', '#1d0a15')
 
   return (
-    <Box align="center" opacity={0.4} fontSize="sm">
+    <Box align="center" py={8} fontSize="sm">
       &copy; {new Date().getFullYear()} Vladislav Šikirjavõi. All Rights Reserved.
       <Box fontSize="xs" mt={1}>
         Last updated December 2026

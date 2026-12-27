@@ -71,6 +71,10 @@ export const gameContent = {
       {
         name: 'Automatic Quality Score & Automatic Summary',
         url: 'https://www.feelingstream.com/automatic-quality-score-with-genai/',
+        links: [
+          { name: 'Automatic Quality Score', url: 'https://www.feelingstream.com/automatic-quality-score-with-genai/' },
+          { name: 'Automatic Summary', url: 'https://www.feelingstream.com/automatic-summary/' },
+        ],
         description: 'LLM-based scoring and summaries of customer service calls, reducing manual review and after-call work. Designed and led the development end-to-end.',
       },
     ],
@@ -92,8 +96,8 @@ export const gameContent = {
     title: 'About',
     bio: 'CTO at Avokaado. I plan, lead teams, write code, and deploy — across the full stack and infrastructure. Background in backend engineering, cloud infrastructure (Azure, Google Cloud, AWS), and AI systems. Building software professionally since 2018.',
     education: [
-      { year: '2016', text: 'BSc, Tallinn University of Technology — Thesis: Implementation of Scrumban in a small software development company' },
-      { year: '2018', text: 'MSc, Tallinn University of Technology — Thesis: Topic patterns extraction from legal texts' },
+      { year: '2016', text: 'BSc, Tallinn University of Technology — Thesis: Implementation of Scrumban in a small software development company', url: 'https://digikogu.taltech.ee/et/Item/7ab426de-79c9-4bab-a5ef-fc15f4cd738d' },
+      { year: '2018', text: 'MSc, Tallinn University of Technology — Thesis: Topic patterns extraction from legal texts', url: 'https://digikogu.taltech.ee/et/Item/43135ad8-e53f-4a18-8f7b-077ba361f70d' },
     ],
     interests: 'Football, Padel, Film industry, Strategy board games, KotKot',
     links: [

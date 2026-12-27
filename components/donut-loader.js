@@ -17,12 +17,8 @@ export const DonutContainer = forwardRef(({ children }, ref) => (
     ref={ref}
     className="donut"
     aria-hidden="true"
-    m="auto"
-    mt={['-10px', '-60px', '-120px']}
-    mb={['-20px', '-140px', '-200px']}
-    w={['100%', 480, 640]}
-    h={[240, 480, 640]}
-    maxW="100vw"
+    w="100%"
+    sx={{ aspectRatio: "1" }}
     position="relative"
     overflow="hidden"
   >

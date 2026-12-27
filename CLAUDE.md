@@ -30,11 +30,9 @@ portfolio-homepage/
     footer.js            -- Copyright + Konami hint
     logo.js              -- Next/Image logo + site name link
     theme-toggle-button.js -- Dark/light toggle with AnimatePresence
-    donut.js             -- Three.js scene: loads GLTF model, OrbitControls, camera animation
+    donut.js             -- Three.js scene: donut from lib/donut-model.js, OrbitControls
     donut-loader.js      -- Spinner + container shown while donut loads
-    bio.js               -- BioSection + BioYear styled components
-    section.js           -- Animated section wrapper (Framer Motion + Chakra)
-    paragraph.js         -- Styled paragraph with text-indent
+    (page text lives in game/content/gameContent.js, shared by pages/index.js and the game; styles in styles/home.module.css)
     game/
       GameMode.js        -- Game mode container: canvas + overlay + touch controls
       engine/
@@ -57,7 +55,6 @@ portfolio-homepage/
     model.js             -- GLTFLoader wrapper: loadGLTFModel(scene, path, options)
     gameContext.js       -- React Context + Konami code listener for game mode toggle
   public/
-    scene.glb            -- 3D donut model (GLTF binary)
     images/              -- Logo, favicons, OG image
 ```
 

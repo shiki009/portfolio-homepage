@@ -10,7 +10,6 @@ const LogoBox = styled.span`
   align-items: center;
   height: 30px;
   line-height: 20px;
-  padding: 10px;
   img {
     transition: 200ms ease;
   }
@@ -25,10 +24,10 @@ const Logo = () => {
   return (
     <Link href="/">
       <LogoBox>
-        <Image src={footPrintImg} width={20} height={20} alt="Vladislav Šikirjavõi — home" />
+        <Image src={footPrintImg} width={32} height={32} style={{ width: 32, height: 32, objectFit: 'cover', borderRadius: '50%' }} alt="Vladislav Šikirjavõi — home" />
         <Text
-          color={useColorModeValue('gray.800', 'whiteAlpha.900')}
-          fontFamily="'Rationale', sans-serif"
+          color={useColorModeValue('#3a0a23', '#ffd3e5')}
+          letterSpacing="normal"
           fontWeight="bold"
           ml={3}
         >
