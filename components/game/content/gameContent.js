@@ -8,12 +8,13 @@ export const gameContent = {
         url: 'https://www.avokaado.io/',
         period: 'April 2025 - Present',
         bullets: [
+          'Took Avokaado\'s AI products from prototype to production with enterprise customers.',
           'Planning the technical roadmap and architecture for Avokaado\'s contract lifecycle management platform.',
           'Leading the engineering team — hiring, code reviews, sprint planning, and day-to-day execution.',
           'Hands-on development across backend, frontend, and infrastructure.',
-          'Deploying and maintaining production systems and CI/CD pipelines, mainly on Google Cloud, with AWS and Azure setups.',
+          'Deploying and maintaining production systems and CI/CD pipelines, mainly on Google Cloud.',
           'Reduced cloud costs and fixed scheduled jobs across the whole cluster.',
-          'Working on SOC 2 compliance.',
+          'Driving ISO 27001 and SOC 2 compliance: risk management, incident response, vulnerability management, audit evidence and customer security reviews.',
         ],
       },
       {
@@ -48,7 +49,19 @@ export const gameContent = {
       {
         name: 'Avo by Avokaado',
         url: 'https://avokaado.io/avo',
-        description: 'Governed AI for legal teams. Turns contracts into AI agents that handle the full lifecycle — drafting, negotiating, approving, and archiving — within defined rules and with every decision explainable and auditable.',
+        description: 'Governed AI agents for legal teams, covering intake, review, negotiation and approval. Co-built hands-on with a small team using Next.js, PostgreSQL and LangGraph. Works in Slack, Teams and Jira, with Google Docs and Word add-ins whose suggested edits the lawyer can accept or reject.',
+      },
+      {
+        name: 'Avokaado MCP Server',
+        description: 'Lets AI assistants such as Claude work securely with a company\'s contracts. Designed and built from prototype to production, with per-user access control, signed identity and audit logging.',
+      },
+      {
+        name: 'Avokaado Cloud Platform',
+        description: 'Kubernetes infrastructure running isolated customer workspaces on Google Cloud. Terraform/OpenTofu, Helm and ArgoCD.',
+      },
+      {
+        name: 'Tetriswork',
+        description: 'My personal AI toolkit for running a CTO\'s day: 15 custom Claude Code skills for daily priorities, code review, ticket diagnosis, release checks and compliance evidence. Drafts by default, with a human approving what goes out.',
       },
       {
         name: 'Vision',
@@ -56,29 +69,23 @@ export const gameContent = {
         description: 'Conversation analytics platform for large enterprises. Built from scratch, including the core backend, microservices, and AI-powered insights layer.',
       },
       {
-        name: 'Automatic Quality Score',
+        name: 'Automatic Quality Score & Automatic Summary',
         url: 'https://www.feelingstream.com/automatic-quality-score-with-genai/',
-        description: 'LLM-based automated scoring of customer service calls. Designed and led the development end-to-end.',
-      },
-      {
-        name: 'Automatic Summary',
-        url: 'https://www.feelingstream.com/automatic-summary/',
-        description: 'Generative AI automation that summarises call conversations, reducing manual after-call work.',
+        description: 'LLM-based scoring and summaries of customer service calls, reducing manual review and after-call work. Designed and led the development end-to-end.',
       },
     ],
   },
   skills: {
     title: 'Skills',
     sections: [
-      { icon: '🐍', label: 'Languages & Frameworks', items: 'Python, Flask, Django, Elasticsearch, React, TypeScript, Redux, Redis, Celery, PostgreSQL, RabbitMQ, REST API, Kafka' },
-      { icon: '🎯', label: 'Strategy', items: 'Aligning technology with business goals, long-term planning' },
-      { icon: '🤖', label: 'AI / ML', items: 'LLMs, NLP, Speech Recognition (ASR), AI-powered automation' },
-      { icon: '☁️', label: 'Cloud & DevOps', items: 'Azure, Google Cloud, AWS, Hetzner, Docker, Kubernetes, ArgoCD, Helm' },
+      { icon: '🐍', label: 'Backend', items: 'Python, Flask, Django, Node.js, PostgreSQL, MySQL, Redis, Celery, RabbitMQ, Kafka, Elasticsearch' },
+      { icon: '⚛️', label: 'Frontend', items: 'TypeScript, React, Next.js, Tailwind CSS' },
+      { icon: '🤖', label: 'AI', items: 'AI agents, MCP, LangGraph, OpenAI, Claude, AWS Bedrock, NLP, speech recognition' },
+      { icon: '⚡', label: 'AI-assisted engineering', items: 'Claude Code, custom skills and agents, MCP integrations, AI-assisted code review and operations' },
+      { icon: '☁️', label: 'Cloud', items: 'Azure, Google Cloud, AWS, Hetzner, Kubernetes, Docker, Terraform/OpenTofu, Helm, ArgoCD, CI/CD' },
       { icon: '🏗', label: 'Architecture', items: 'Scalable microservices, event-driven architectures, high-availability systems' },
-      { icon: '🏆', label: 'Leadership', items: 'Hiring, mentoring, building high-performance engineering teams' },
-      { icon: '⚡', label: 'AI Tools', items: 'GitHub Copilot, OpenAI tools, Prompt Engineering' },
-      { icon: '🔄', label: 'Process', items: 'Scrum, Kanban, CI/CD Pipelines, stakeholder management' },
-      { icon: '🔒', label: 'Compliance', items: 'ISO27001, SOC 2, data governance, risk management' },
+      { icon: '🔒', label: 'Security & compliance', items: 'ISO 27001, SOC 2, risk management, incident response, vulnerability management, SAST/SCA, SSO (OIDC/SAML)' },
+      { icon: '🎯', label: 'Leadership', items: 'Technical strategy, hiring, mentoring, enterprise customers' },
     ],
   },
   about: {

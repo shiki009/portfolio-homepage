@@ -54,9 +54,13 @@ const ProjectsContent = ({ data }) => {
       {data.sections.map((p, i) => (
         <Box key={i} p={4} borderRadius="lg" bg={cardBg} borderWidth={1} borderColor={borderColor}>
           <Heading size="sm" fontFamily="'Rationale'">
-            <Link href={p.url} isExternal color={linkColor} textUnderlineOffset={3}>
-              {p.name}
-            </Link>
+            {p.url ? (
+              <Link href={p.url} isExternal color={linkColor} textUnderlineOffset={3}>
+                {p.name}
+              </Link>
+            ) : (
+              p.name
+            )}
           </Heading>
           <Text fontSize="sm" mt={2} lineHeight="tall">{p.description}</Text>
         </Box>

@@ -253,6 +253,9 @@ const Page = () => {
               bg={useColorModeValue('gray.100', 'gray.700')}
             >
               <Paragraph>
+                🚀 <strong>Took</strong> Avokaado&apos;s AI products from
+                prototype to production with enterprise customers.
+                <br />
                 🛠 <strong>Planning</strong> the technical roadmap and
                 architecture for Avokaado&apos;s contract lifecycle management
                 platform.
@@ -264,13 +267,14 @@ const Page = () => {
                 frontend, and infrastructure.
                 <br />
                 🚢 <strong>Deploying and maintaining</strong> production
-                systems and CI/CD pipelines, mainly on <strong>Google Cloud</strong>,
-                with <strong>AWS</strong> and <strong>Azure</strong> setups.
+                systems and CI/CD pipelines, mainly on <strong>Google Cloud</strong>.
                 <br />
                 💰 <strong>Reduced</strong> cloud costs and fixed scheduled jobs
                 across the whole cluster.
                 <br />
-                🔒 <strong>Working on</strong> SOC 2 compliance.
+                🔒 <strong>Driving</strong> ISO 27001 and SOC 2 compliance: risk
+                management, incident response, vulnerability management,
+                audit evidence and customer security reviews.
               </Paragraph>
             </Box>
           </Collapse>
@@ -282,41 +286,35 @@ const Page = () => {
         </Heading>
         <BioSection>
           <BioYear>🐍</BioYear>
-          Python, Flask, Django, Elasticsearch, React, TypeScript, Redux, Redis,
-          Celery, PostgreSQL, RabbitMQ, REST API, Kafka
+          <strong>Backend:</strong> Python, Flask, Django, Node.js, PostgreSQL, MySQL, Redis, Celery, RabbitMQ, Kafka, Elasticsearch
         </BioSection>
         <BioSection>
-          <BioYear>🎯</BioYear>
-          Aligning technology with business goals, long-term planning
+          <BioYear>⚛️</BioYear>
+          <strong>Frontend:</strong> TypeScript, React, Next.js, Tailwind CSS
         </BioSection>
         <BioSection>
           <BioYear>🤖</BioYear>
-          LLMs, NLP, Speech Recognition (ASR), AI-powered automation
-        </BioSection>
-        <BioSection>
-          <BioYear>☁️</BioYear>
-          Azure, Google Cloud, AWS, Hetzner, Docker, Kubernetes, ArgoCD, Helm
-        </BioSection>
-        <BioSection>
-          <BioYear>🏗</BioYear>
-          Scalable microservices, event-driven architectures, high-availability
-          systems
-        </BioSection>
-        <BioSection>
-          <BioYear>🏆</BioYear>
-          Hiring, mentoring, building high-performance engineering teams
+          <strong>AI:</strong> AI agents, MCP, LangGraph, OpenAI, Claude, AWS Bedrock, NLP, speech recognition
         </BioSection>
         <BioSection>
           <BioYear>⚡</BioYear>
-          GitHub Copilot, OpenAI tools, Prompt Engineering
+          <strong>AI-assisted engineering:</strong> Claude Code, custom skills and agents, MCP integrations, AI-assisted code review and operations
         </BioSection>
         <BioSection>
-          <BioYear>🔄</BioYear>
-          Scrum, Kanban, CI/CD Pipelines, stakeholder management
+          <BioYear>☁️</BioYear>
+          <strong>Cloud:</strong> Azure, Google Cloud, AWS, Hetzner, Kubernetes, Docker, Terraform/OpenTofu, Helm, ArgoCD, CI/CD
+        </BioSection>
+        <BioSection>
+          <BioYear>🏗</BioYear>
+          <strong>Architecture:</strong> Scalable microservices, event-driven architectures, high-availability systems
         </BioSection>
         <BioSection>
           <BioYear>🔒</BioYear>
-          ISO27001, SOC 2, data governance, risk management
+          <strong>Security &amp; compliance:</strong> ISO 27001, SOC 2, risk management, incident response, vulnerability management, SAST/SCA, SSO (OIDC/SAML)
+        </BioSection>
+        <BioSection>
+          <BioYear>🎯</BioYear>
+          <strong>Leadership:</strong> Technical strategy, hiring, mentoring, enterprise customers
         </BioSection>
       </Section>
       <Section delay={0.2}>
@@ -327,45 +325,47 @@ const Page = () => {
           <BioYear>⚖️</BioYear>
           <Link target="_blank" rel="noopener noreferrer" href="https://avokaado.io/avo">
             Avo by Avokaado
-          </Link>{' '}
-          - Governed AI for legal teams. Turns contracts into AI agents that
-          handle the full lifecycle — drafting, negotiating, approving, and
-          archiving — within defined rules and with every decision explainable
-          and auditable.
+          </Link>
+          {' '}
+          - Governed AI agents for legal teams, covering intake, review, negotiation and approval. Co-built hands-on with a small team using Next.js, PostgreSQL and LangGraph. Works in Slack, Teams and Jira, with Google Docs and Word add-ins whose suggested edits the lawyer can accept or reject.
+        </BioSection>
+        <BioSection>
+          <BioYear>🔌</BioYear>
+          <strong>Avokaado MCP Server</strong>
+          {' '}
+          - Lets AI assistants such as Claude work securely with a company&apos;s contracts. Designed and built from prototype to production, with per-user access control, signed identity and audit logging.
+        </BioSection>
+        <BioSection>
+          <BioYear>☁️</BioYear>
+          <strong>Avokaado Cloud Platform</strong>
+          {' '}
+          - Kubernetes infrastructure running isolated customer workspaces on Google Cloud. Terraform/OpenTofu, Helm and ArgoCD.
+        </BioSection>
+        <BioSection>
+          <BioYear>🧩</BioYear>
+          <strong>Tetriswork</strong>
+          {' '}
+          - My personal AI toolkit for running a CTO&apos;s day: 15 custom Claude Code skills for daily priorities, code review, ticket diagnosis, release checks and compliance evidence. Drafts by default, with a human approving what goes out.
         </BioSection>
         <BioSection>
           <BioYear>🔍</BioYear>
-          <Link
-            target="_blank" rel="noopener noreferrer"
-            href="https://www.feelingstream.com/product-overview/"
-          >
+          <Link target="_blank" rel="noopener noreferrer" href="https://www.feelingstream.com/product-overview/">
             Vision
-          </Link>{' '}
-          - Conversation analytics platform for large enterprises. Built from
-          scratch, including the core backend, microservices, and AI-powered
-          insights layer.
+          </Link>
+          {' '}
+          - Conversation analytics platform for large enterprises. Built from scratch, including the core backend, microservices, and AI-powered insights layer.
         </BioSection>
         <BioSection>
           <BioYear>📊</BioYear>
-          <Link
-            target="_blank" rel="noopener noreferrer"
-            href="https://www.feelingstream.com/automatic-quality-score-with-genai/"
-          >
+          <Link target="_blank" rel="noopener noreferrer" href="https://www.feelingstream.com/automatic-quality-score-with-genai/">
             Automatic Quality Score
-          </Link>{' '}
-          - LLM-based automated scoring of customer service calls. Designed and
-          led the development end-to-end.
-        </BioSection>
-        <BioSection>
-          <BioYear>📝</BioYear>
-          <Link
-            target="_blank" rel="noopener noreferrer"
-            href="https://www.feelingstream.com/automatic-summary/"
-          >
+          </Link>
+          {' & '}
+          <Link target="_blank" rel="noopener noreferrer" href="https://www.feelingstream.com/automatic-summary/">
             Automatic Summary
-          </Link>{' '}
-          - Generative AI automation that summarises call conversations,
-          reducing manual after-call work.
+          </Link>
+          {' '}
+          - LLM-based scoring and summaries of customer service calls, reducing manual review and after-call work. Designed and led the development end-to-end.
         </BioSection>
       </Section>
       <Section delay={0.3}>
