@@ -8,12 +8,13 @@ export const gameContent = {
         url: 'https://www.avokaado.io/',
         period: 'April 2025 - Present',
         bullets: [
+          '100+ customer workspaces in production, on infrastructure I lead.',
           'Took Avokaado\'s AI products from prototype to production with enterprise customers.',
           'Planning the technical roadmap and architecture for Avokaado\'s contract lifecycle management platform.',
           'Leading the engineering team — hiring, code reviews, sprint planning, and day-to-day execution.',
           'Hands-on development across backend, frontend, and infrastructure.',
           'Deploying and maintaining production systems and CI/CD pipelines, mainly on Google Cloud.',
-          'Reduced cloud costs and fixed scheduled jobs across the whole cluster.',
+          'Fixed scheduled jobs across the whole cluster.',
           'Driving ISO 27001 and SOC 2 compliance: risk management, incident response, vulnerability management, audit evidence and customer security reviews.',
         ],
       },
@@ -57,11 +58,11 @@ export const gameContent = {
       },
       {
         name: 'Avokaado Cloud Platform',
-        description: 'Kubernetes infrastructure running isolated customer workspaces on Google Cloud. Terraform/OpenTofu, Helm and ArgoCD.',
+        description: 'Kubernetes infrastructure running 100+ isolated customer workspaces on Google Cloud. Terraform/OpenTofu, Helm and ArgoCD.',
       },
       {
         name: 'Tetriswork',
-        description: 'My personal AI toolkit for running a CTO\'s day: 15 custom Claude Code skills for daily priorities, code review, ticket diagnosis, release checks and compliance evidence. Drafts by default, with a human approving what goes out.',
+        description: 'Personal toolkit of 15 custom Claude Code skills that helps me plan the day, review code and check releases.',
       },
       {
         name: 'Vision',
