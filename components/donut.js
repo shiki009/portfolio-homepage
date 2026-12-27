@@ -47,7 +47,10 @@ const Donut = () => {
       controls.update()
       renderer.render(scene, camera)
     }
-    const resize = new ResizeObserver(() => renderer.setSize(container.clientWidth, container.clientHeight))
+    const resize = new ResizeObserver(() => {
+      renderer.setSize(container.clientWidth, container.clientHeight)
+      renderer.render(scene, camera) // resizing clears the canvas
+    })
     resize.observe(container)
     animate()
 
