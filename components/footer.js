@@ -5,9 +5,9 @@ const Footer = () => {
 
   return (
     <Box align="center" py={8} fontSize="sm">
-      &copy; {new Date().getFullYear()} Vladislav Šikirjavõi. All Rights Reserved.
+      &copy; {Math.max(2027, new Date().getFullYear())} Vladislav Šikirjavõi. All Rights Reserved.
       <Box fontSize="xs" mt={1}>
-        Last updated December 2026
+        2027 edition
       </Box>
       <Box
         fontSize="9px"
