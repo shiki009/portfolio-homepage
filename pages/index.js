@@ -89,7 +89,7 @@ const Page = () => {
           </Link>
           . I plan, lead teams, write code, and deploy — across the full stack
           and infrastructure. Background in backend engineering, cloud
-          infrastructure, and AI systems. I have been building software
+          infrastructure (Azure, Google Cloud, AWS), and AI systems. I have been building software
           professionally since 2018.
         </Paragraph>
       </Section>
@@ -184,7 +184,8 @@ const Page = () => {
                 🛠 <strong>Designed</strong> real-time AI-driven insights
                 delivery based on customer conversations.
                 <br />
-                🛠 <strong>Led</strong> Kubernetes-based deployments with{' '}
+                🛠 <strong>Led</strong> the full <strong>Azure</strong> setup,
+                from applications to Kubernetes deployments with{' '}
                 <strong>ArgoCD</strong> and Helm charts.
               </Paragraph>
             </Box>
@@ -263,7 +264,13 @@ const Page = () => {
                 frontend, and infrastructure.
                 <br />
                 🚢 <strong>Deploying and maintaining</strong> production
-                systems, CI/CD pipelines, and cloud infrastructure.
+                systems and CI/CD pipelines, mainly on <strong>Google Cloud</strong>,
+                with <strong>AWS</strong> and <strong>Azure</strong> setups.
+                <br />
+                💰 <strong>Reduced</strong> cloud costs and fixed scheduled jobs
+                across the whole cluster.
+                <br />
+                🔒 <strong>Working on</strong> SOC 2 compliance.
               </Paragraph>
             </Box>
           </Collapse>
@@ -288,7 +295,7 @@ const Page = () => {
         </BioSection>
         <BioSection>
           <BioYear>☁️</BioYear>
-          Docker, Kubernetes, ArgoCD, Helm
+          Azure, Google Cloud, AWS, Hetzner, Docker, Kubernetes, ArgoCD, Helm
         </BioSection>
         <BioSection>
           <BioYear>🏗</BioYear>
@@ -309,7 +316,7 @@ const Page = () => {
         </BioSection>
         <BioSection>
           <BioYear>🔒</BioYear>
-          ISO27001, data governance, risk management
+          ISO27001, SOC 2, data governance, risk management
         </BioSection>
       </Section>
       <Section delay={0.2}>
